@@ -1,0 +1,23 @@
+run_name: smoke_test
+seed: 42
+dataset: FashionMNIST
+data_dir: data
+output_dir: runs
+checkpoint_dir: checkpoints
+model:
+  type: mlp
+  hidden_sizes: [64]
+training:
+  epochs: 1
+  batch_size: 64
+  lr: 0.001
+  weight_decay: 0.0
+  optimizer: adam
+  device: auto
+  max_train_batches: 3
+  max_eval_batches: 2
+logging:
+  use_tensorboard: true
+  tensorboard_dir: runs/tensorboard
+  experiment_log_path: runs/runs.csv
+  log_every: 1
